@@ -1,8 +1,8 @@
-# 🧠 Apprentissage par Renforcement - Jeu du Trésor
+#  Apprentissage par Renforcement - Jeu du Trésor
 
 Application web interactive pour visualiser et comparer différents algorithmes d'apprentissage par renforcement (Q-Learning, Double Q-Learning, SARSA).
 
-## 📁 Architecture du Projet
+##  Architecture du Projet
 ```
 RLWeb/
 ├── app.py              # Point d'entrée Flask
@@ -17,11 +17,11 @@ RLWeb/
 │   └── script.js       # Logique front-end (JavaScript)
 └── README.md           # Documentation
 ```
-## 🖼️ Interface de l’application
+##  Interface de l’application
 
 ![Interface du Jeu du Trésor](interface.png)
 
-## 🤖 Mode démonstration
+##  Mode démonstration
 
 ![Démonstration du Jeu du Trésor](demenstration.png)
 
@@ -31,7 +31,7 @@ RLWeb/
 👉 [Cliquez ici pour voir la démonstration](Projet_Rl_Demo.mp4)
 
 
-## 🚀 Installation
+##  Installation
 
 ### Prérequis
 - Python 3.8+
@@ -64,7 +64,7 @@ python app.py
 5. **Accéder à l'application**
 Ouvrir votre navigateur à l'adresse : `http://localhost:5000`
 
-## 📚 Modules
+##  Modules
 
 ### `environment.py`
 Gère l'environnement de la grille :
@@ -108,16 +108,16 @@ Serveur Flask avec les endpoints API :
 4. **Démonstration** : Voir le chemin optimal trouvé
 5. **Réinitialiser** : Recommencer l'entraînement
 
-## 🎯 Fonctionnalités
+##  Fonctionnalités
 
-- ✅ 3 algorithmes d'apprentissage par renforcement
-- ✅ Visualisation en temps réel de l'entraînement
-- ✅ Statistiques détaillées (taux de succès, récompense moyenne, etc.)
-- ✅ Affichage des Q-values sur la grille
-- ✅ Mode démonstration pour voir le chemin optimal
-- ✅ Interface responsive et intuitive
+-  3 algorithmes d'apprentissage par renforcement
+-  Visualisation en temps réel de l'entraînement
+-  Statistiques détaillées (taux de succès, récompense moyenne, etc.)
+-  Affichage des Q-values sur la grille
+-  Mode démonstration pour voir le chemin optimal
+-  Interface responsive et intuitive
 
-## 📊 Environnement
+##  Environnement
 
 La grille 8×8 contient :
 - 🤖 **Agent** : Position de départ (0, 7)
@@ -133,7 +133,7 @@ La grille 8×8 contient :
 - **ML** : NumPy (calculs matriciels)
 - **Algorithmes** : Q-Learning, Double Q-Learning, SARSA
 
-## 🧠 Algorithmes implémentés
+##  Algorithmes implémentés
 
 ### 🔹 Q-Learning (off-policy)
 
@@ -159,14 +159,14 @@ SARSA (State–Action–Reward–State–Action) est un algorithme on-policy qui
 **Équation de mise à jour :**
 Q(s,a) ← Q(s,a) + α [ r + γ Q(s′,a′) − Q(s,a) ]
 
-## 📊 Tableau comparatif des algorithmes d’apprentissage par renforcement
+##  Tableau comparatif des algorithmes d’apprentissage par renforcement
 
 | Critère | **Q-Learning** | **Double Q-Learning** | **SARSA** |
 |--------|---------------|----------------------|-----------|
 | **Type** | Off-policy | Off-policy | On-policy |
 | **Idée clé** | Apprend via la meilleure action possible | Réduit la surestimation avec deux tables Q | Apprend selon la politique suivie |
 | **Mise à jour** | `max Q(s′,a′)` | `Q1 / Q2 alternées` | `Q(s′,a′)` |
-| **Surestimation** | Élevée ⚠️ | Faible ✅ | Faible ✅ |
+| **Surestimation** | Élevée  | Faible  | Faible  |
 | **Stabilité** | Moyenne | Élevée | Élevée |
 | **Convergence** | Rapide | Moyenne | Plus lente |
 | **Comportement** | Risqué | Équilibré | Prudent |
@@ -174,7 +174,7 @@ Q(s,a) ← Q(s,a) + α [ r + γ Q(s′,a′) − Q(s,a) ]
 | **Résultat (Jeu du Trésor)** | Rapide mais instable | Stable et fiable | Sûr mais plus long |
 
 
-## 👨‍💻 Auteur
+##  Auteur
 
 Nada Cherni & Maysen Chiha 
 
